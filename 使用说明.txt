@@ -1,0 +1,46 @@
+﻿中国域名、共享域名及中国企业海外服务直连规则集（2026-12-02）
+
+本次策略
+以 Loyalsoldier 202611302204 geosite:cn 为基底，合并四应用域名、69 个已识别共享根域，以及清单内的中国企业海外服务域名，统一交给 direct。
+Cici/Dola、Keeta、TeraBox、TikTok、CapCut、Lark、Coze、Temu 等已列出的海外服务也已并入 china-direct；wetv.qq.com 同样直连。
+主规则不再含有排除海外域名的 invert 或逻辑例外。共享根域及其子域也全部直连。
+范围限于本包基底和已列出的域名；不表示所有国外网站直连，也不是中国企业海外域名的穷尽清单。
+
+文件用途
+china-direct.srs：推荐加载的合并规则，已包含中国域名、共享根域及本包海外服务域名。只需加载这一份即可覆盖本包的直连策略。
+china-direct.json：可编辑源文件，采用 sing-box source version 5。
+shared-direct.json / .srs：共享根域直连子集，便于单独审核或使用。
+overseas-direct.json / .srs：中国企业海外服务的直连子集，便于审核或单独使用，已经并入主规则。
+integration-fragment.json：route 与 dns 合并片段，主规则使用 outbound: direct 和 server: direct-dns-1；不是完整客户端配置。
+reference/policy-inputs.json：输入清单及来源分类。overseas_dedicated 字段保留来源分类，全部纳入直连。
+reference/base-cn.source.json：原始 geosite:cn 域名输入，供重建。
+build.json / validation.json / SHA256SUMS：构建统计、内核验证与文件校验。
+
+加载和替换
+1. 将 china-direct.srs 放在固定可读路径，按 integration-fragment.json 设置 local / binary 规则集。
+2. 合并片段中的 china-direct → direct 路由和 china-direct → direct-dns-1 DNS 规则；将 DNS 标签替换为现有配置中的直连 DNS 标签。
+3. 删除先前配置中 overseas-dedicated → proxy 及其远程 DNS 规则，避免旧的优先规则覆盖本包策略。无需单独加载 overseas-direct 或 shared-direct。
+4. 保留 TUN 的 sniff / hijack-dns 等框架规则在前；将本包业务规则放在企业整包、其他代理分流和通用 UDP443 拦截之前，使用 Rule 模式。
+5. 本次更新规则文件和配置参考片段，未修改正在运行的客户端。
+
+格式与统计
+JSON 使用新版 source version 5，由 sing-box 1.14.6 编译。纯域名规则的 SRS 二进制头自动采用 version 2，源格式版本与二进制头版本不同。
+合并去重后：109720 个域名后缀、404 个精确域名、8 条正则。
+已列海外服务子集：44 个后缀和 1 个精确域名；主规则中的祖先共享后缀可覆盖其中的域名。
+不包含 IP CIDR、进程或 domain_keyword 规则，未整体加入公共 Akamai / Cloudflare 根域。
+
+共享根域清单
+bytedance: bytecdn.cn, bytecdn.com, bytecdn.net, bytedanceapi.com, bytedapm.com, bytedns.net, bytedns1.com, bytedns2.com, bytednsdoc.com, bytegoofy.com, byteimg.com, byteoversea.com, bytescm.com, bytetos.com, ibytedapm.com, ibytedtos.com, ibyteimg.com, pstatp.com, snssdk.com, volccdn.com, volcengine.com, volces.com, volcimagex.com, zijieapi.com, zijiecdn.com
+tencent: gtimg.cn, gtimg.com, myqcloud.com, qcloud.com, qcloudcdn.com, qcloudimg.com, qlogo.cn, qpic.cn, qq.com, tencent-cloud.net, tencentcloudapi.com, tencentcos.com, tencentcs.com, tenpay.com
+baidu: baidu.com, baidubce.com, bce-cdn.cn, bce-cdn.com, bce-cdn.net, bcebos.com, bdimg.com, bdstatic.com, bdycdn.cn, bdycdn.com, bdycdn.net, bdydns.cn, bdydns.com, bdydns.net, jomocdn.cn, jomocdn.net, jomodns.cn, jomodns.com, jomodns.net, shifen.com
+meituan: 51ping.com, baobaoaichi.cn, dianping.com, dpfile.com, maoyan.com, meituan.com, meituan.net, mtyun.com, neixin.cn, sankuai.com
+
+重建与验证（Node.js）
+node tools/rebuild.cjs "C:/path/to/sing-box.exe"
+node tools/validate.cjs "C:/path/to/sing-box.exe"
+也可设置 SING_BOX_BINARY；source version 5 需要支持该源格式的编译器（1.14 或更高）。
+验证覆盖实际二进制域名匹配、域名边界、反编译保真和 route / DNS 配置检查。未进行真实账号或网络可用性测试。
+直连策略无法单独决定应用版本、账号地区或 Cookie，因此不保证消除国际版跳转。
+
+许可证与修改说明
+本集合为规则数据转换、合并、去重后的修改版，修改日期 2026-12-02；按附带 GPL-3.0 许可证分发，相关上游许可证见 reference/。

@@ -1,0 +1,48 @@
+{
+  "compiler": "sing-box version 1.14.6",
+  "policy": "China domains + all listed shared roots + listed Chinese companies overseas service domains direct",
+  "base_entries": {
+    "domain": 562,
+    "domain_suffix": 109688,
+    "domain_regex": 8
+  },
+  "shared_roots": 69,
+  "overseas_direct": {
+    "domain": 1,
+    "domain_suffix": 44
+  },
+  "positive_after_deduplication": {
+    "domain": 404,
+    "domain_suffix": 109720,
+    "domain_regex": 8
+  },
+  "no_ip_cidr": true,
+  "no_process_rules": true,
+  "no_domain_keyword": true,
+  "artifacts": [
+    {
+      "source": "china-direct.json",
+      "binary": "china-direct.srs",
+      "source_version": 5,
+      "binary_header_version": 2,
+      "bytes": 438355,
+      "sha256": "868f48039c3b29981ae89bb03dab88fc9ffd84f5ef255503e1b95065aedd192e"
+    },
+    {
+      "source": "shared-direct.json",
+      "binary": "shared-direct.srs",
+      "source_version": 5,
+      "binary_header_version": 2,
+      "bytes": 502,
+      "sha256": "d2574d24447a93889f596fd8d4e6a3d857d36987db93d456a1a03572c3d2fc37"
+    },
+    {
+      "source": "overseas-direct.json",
+      "binary": "overseas-direct.srs",
+      "source_version": 5,
+      "binary_header_version": 2,
+      "bytes": 444,
+      "sha256": "e962cd58e2e25a30b01bfcf17cfa70c5d346e92709438038fa93340d3934f9c1"
+    }
+  ]
+}

@@ -1,0 +1,3123 @@
+{
+  "passed": true,
+  "client_configuration_changed": false,
+  "compiler": "sing-box version 1.14.6",
+  "checks": [
+    {
+      "file": "china-direct.srs",
+      "host": "bytecdn.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytecdn.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytecdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytecdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytecdn.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytecdn.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytedanceapi.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytedanceapi.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytedapm.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytedapm.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytedns.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytedns.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytedns1.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytedns1.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytedns2.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytedns2.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytednsdoc.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytednsdoc.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytegoofy.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytegoofy.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "byteimg.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.byteimg.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "byteoversea.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.byteoversea.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytescm.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytescm.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bytetos.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bytetos.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ibytedapm.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.ibytedapm.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ibytedtos.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.ibytedtos.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ibyteimg.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.ibyteimg.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "pstatp.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.pstatp.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "snssdk.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.snssdk.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "volccdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.volccdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "volcengine.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.volcengine.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "volces.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.volces.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "volcimagex.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.volcimagex.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "zijieapi.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.zijieapi.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "zijiecdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.zijiecdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "gtimg.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.gtimg.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "gtimg.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.gtimg.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "myqcloud.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.myqcloud.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qcloud.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qcloud.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qcloudcdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qcloudcdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qcloudimg.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qcloudimg.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qlogo.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qlogo.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qpic.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qpic.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qq.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.qq.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tencent-cloud.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.tencent-cloud.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tencentcloudapi.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.tencentcloudapi.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tencentcos.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.tencentcos.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tencentcs.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.tencentcs.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tenpay.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.tenpay.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baidu.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.baidu.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baidubce.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.baidubce.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bce-cdn.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bce-cdn.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bce-cdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bce-cdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bce-cdn.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bce-cdn.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bcebos.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bcebos.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdimg.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdimg.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdstatic.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdstatic.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdycdn.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdycdn.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdycdn.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdycdn.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdycdn.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdycdn.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdydns.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdydns.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdydns.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdydns.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bdydns.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.bdydns.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "jomocdn.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.jomocdn.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "jomocdn.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.jomocdn.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "jomodns.cn",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.jomodns.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "jomodns.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.jomodns.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "jomodns.net",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.jomodns.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "shifen.com",
+      "expected": true,
+      "label": "共享根域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.shifen.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "51ping.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.51ping.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baobaoaichi.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.baobaoaichi.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dianping.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.dianping.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dpfile.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.dpfile.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "maoyan.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.maoyan.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "meituan.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.meituan.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "meituan.net",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.meituan.net",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "mtyun.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.mtyun.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "neixin.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.neixin.cn",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "sankuai.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.sankuai.com",
+      "expected": true,
+      "label": "共享子域",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "apd-pcdnwxlogin.teg.tencent-cloud.net",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "btrace.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dldir1.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "slife.xy-asia.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "soup.v.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "vweixinf.tc.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "weixin110.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wup.imtt.qq.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "openapi.baidu.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "passport.baidu.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wappass.baidu.com",
+      "expected": true,
+      "label": "四应用明确主机",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "doubao.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "doubao.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "doubaoapps.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "doubaocdn.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "iot-tencent.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lbs.gtimg.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "map.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "servicewechat.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "up-hl.3g.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "vweixinthumb.tc.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wechat.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wechatlegal.net",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wechatos.net",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wechatpay.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "weixin.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "weixin.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "weixinbridge.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "weixinsxy.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wx.gtimg.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wx.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wxapp.tc.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wxs.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "yun-hl.3g.qq.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baidupcs.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baidupcs.com.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baidupcs.net",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baiduyuncdn.cn",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baiduyuncdn.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "baiduyuncdn.net",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "nd-static.bdstatic.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ndstatic.cdn.bcebos.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "pan.baidu.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "pcs.baidu.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "staticiot.cdn.bcebos.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "staticsns.cdn.bcebos.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "yun.baidu.com",
+      "expected": true,
+      "label": "四应用后缀",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "aliexpress.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.aliexpress.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "aliexpress.ru",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.aliexpress.ru",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bilibili.tv",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.bilibili.tv",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "byteplus.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.byteplus.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "capcut.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.capcut.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "cici.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.cici.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ciciai.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.ciciai.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "coze.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.coze.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didi-food.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.didi-food.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didiglobal.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.didiglobal.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didimobility.co.jp",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.didimobility.co.jp",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dola.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.dola.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dreamina.capcut.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.dreamina.capcut.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "fizzo.org",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.fizzo.org",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "iq.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.iq.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "joybuy.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.joybuy.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "keeta-global.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.keeta-global.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "kwai.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.kwai.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "larksuite.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.larksuite.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.co.id",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.co.id",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.co.th",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.co.th",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com.my",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.com.my",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com.ph",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.com.ph",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.sg",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.sg",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.vn",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.lazada.vn",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "mykeeta.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.mykeeta.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "snackvideo.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.snackvideo.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "temu.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.temu.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tiktok.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.tiktok.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tiktokshop.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.tiktokshop.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "trip.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.trip.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "voovmeeting.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.voovmeeting.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "webnovel.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.webnovel.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wetv.vip",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.wetv.vip",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "youku.tv",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.youku.tv",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "youkuplay.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.youkuplay.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ciciaicdn.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.ciciaicdn.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "1024terabox.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.1024terabox.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bestclouddrive.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.bestclouddrive.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "freeterabox.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.freeterabox.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "nephobox.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.nephobox.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "terabox.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.terabox.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "terabox1024.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.terabox1024.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "teraboxcdn.com",
+      "expected": true,
+      "label": "海外服务直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.teraboxcdn.com",
+      "expected": true,
+      "label": "海外服务子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wetv.qq.com",
+      "expected": true,
+      "label": "海外精确主机直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "probe.wetv.qq.com",
+      "expected": true,
+      "label": "共享根域子域直连",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.gov.cn",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.baidu.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.taobao.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.jd.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.doubao.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lf3-short.ibytedapm.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "cdn.byteoversea.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tos.ibytedtos.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "img.ibyteimg.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "cos.ap-hongkong.myqcloud.com",
+      "expected": true,
+      "label": "国内基底/共享资源",
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.google.com",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "openai.com",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "www.youtube.com",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "doubao.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "notdoubao.com",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "byteoversea.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "qq.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "域名边界/非中国站",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "aliexpress.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "aliexpress.ru.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bilibili.tv.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "byteplus.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "capcut.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "cici.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ciciai.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "coze.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didi-food.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didiglobal.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "didimobility.co.jp.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dola.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "dreamina.capcut.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "fizzo.org.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "iq.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "joybuy.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "keeta-global.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "kwai.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "larksuite.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.co.id.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.co.th.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com.my.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.com.ph.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.sg.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "lazada.vn.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "mykeeta.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "snackvideo.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "temu.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tiktok.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "tiktokshop.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "trip.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "voovmeeting.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "webnovel.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "wetv.vip.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "youku.tv.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "youkuplay.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "ciciaicdn.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "1024terabox.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "bestclouddrive.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "freeterabox.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "nephobox.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "terabox.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "terabox1024.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "china-direct.srs",
+      "host": "teraboxcdn.com.routing-boundary-test.net",
+      "expected": false,
+      "label": "海外域名边界",
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "probe.byteoversea.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "lf3-short.ibytedapm.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "probe.bcebos.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "wetv.qq.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "probe.wetv.qq.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "shared-direct.srs",
+      "host": "www.doubao.com",
+      "expected": false,
+      "observed": false,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "aliexpress.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "aliexpress.ru",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "bilibili.tv",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "byteplus.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "capcut.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "cici.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "ciciai.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "coze.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "didi-food.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "didiglobal.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "didimobility.co.jp",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "dola.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "dreamina.capcut.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "fizzo.org",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "iq.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "joybuy.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "keeta-global.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "kwai.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "larksuite.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.co.id",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.co.th",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.com.my",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.com.ph",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.sg",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "lazada.vn",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "mykeeta.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "snackvideo.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "temu.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "tiktok.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "tiktokshop.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "trip.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "voovmeeting.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "webnovel.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "wetv.vip",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "youku.tv",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "youkuplay.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "ciciaicdn.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "1024terabox.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "bestclouddrive.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "freeterabox.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "nephobox.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "terabox.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "terabox1024.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "teraboxcdn.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    },
+    {
+      "file": "overseas-direct.srs",
+      "host": "wetv.qq.com",
+      "expected": true,
+      "observed": true,
+      "pass": true
+    }
+  ],
+  "roundtrip": [
+    {
+      "file": "china-direct.srs",
+      "decompiled_source_version": 2,
+      "domain_union_retained": true,
+      "no_overseas_exclusion": true,
+      "pass": true
+    }
+  ],
+  "config_checks": [
+    {
+      "format": 5,
+      "route_and_dns_action_format": true,
+      "pass": true,
+      "message": ""
+    }
+  ],
+  "source_schema": [
+    {
+      "source": "china-direct.json",
+      "source_version": 5,
+      "pass": true
+    },
+    {
+      "source": "shared-direct.json",
+      "source_version": 5,
+      "pass": true
+    },
+    {
+      "source": "overseas-direct.json",
+      "source_version": 5,
+      "pass": true
+    }
+  ],
+  "notes": [
+    "CLI rule-set match 对编译后二进制进行真实内核匹配；未进行登录、通话、支付、DNS地域、下载测速或真实代理出口测试。",
+    "中国域名、共享域名和已列出的中国企业海外域名全部匹配 china-direct；overseas-direct 是便于审核的海外域名子集。",
+    "JSON version 5 纯域名输入由当前编译器自动写成 SRS version 2，以使用域名后缀内存优化；不强制伪造 SRS version 5 头。"
+  ],
+  "match_checks": 391
+}

@@ -1,0 +1,931 @@
+{
+  "policy": "国内域名、全部已识别共享根域、清单内中国企业的海外服务域名均直连；无海外专用域名排除。overseas_dedicated 字段保留域名来源分类，其内容全部并入 china-direct。",
+  "shared_groups": [
+    {
+      "id": "bytedance",
+      "domain_suffix": [
+        "bytecdn.cn",
+        "bytecdn.com",
+        "bytecdn.net",
+        "bytedanceapi.com",
+        "bytedapm.com",
+        "bytedns.net",
+        "bytedns1.com",
+        "bytedns2.com",
+        "bytednsdoc.com",
+        "bytegoofy.com",
+        "byteimg.com",
+        "byteoversea.com",
+        "bytescm.com",
+        "bytetos.com",
+        "ibytedapm.com",
+        "ibytedtos.com",
+        "ibyteimg.com",
+        "pstatp.com",
+        "snssdk.com",
+        "volccdn.com",
+        "volcengine.com",
+        "volces.com",
+        "volcimagex.com",
+        "zijieapi.com",
+        "zijiecdn.com"
+      ],
+      "evidence": "指定的共享/资源/平台根域；已检查存在于原始 geosite 或前次产品清单中。直连属于本次用户指定策略，不等于域名仅在中国大陆部署。"
+    },
+    {
+      "id": "tencent",
+      "domain_suffix": [
+        "gtimg.cn",
+        "gtimg.com",
+        "myqcloud.com",
+        "qcloud.com",
+        "qcloudcdn.com",
+        "qcloudimg.com",
+        "qlogo.cn",
+        "qpic.cn",
+        "qq.com",
+        "tencent-cloud.net",
+        "tencentcloudapi.com",
+        "tencentcos.com",
+        "tencentcs.com",
+        "tenpay.com"
+      ],
+      "evidence": "指定的共享/资源/平台根域；已检查存在于原始 geosite 或前次产品清单中。直连属于本次用户指定策略，不等于域名仅在中国大陆部署。"
+    },
+    {
+      "id": "baidu",
+      "domain_suffix": [
+        "baidu.com",
+        "baidubce.com",
+        "bce-cdn.cn",
+        "bce-cdn.com",
+        "bce-cdn.net",
+        "bcebos.com",
+        "bdimg.com",
+        "bdstatic.com",
+        "bdycdn.cn",
+        "bdycdn.com",
+        "bdycdn.net",
+        "bdydns.cn",
+        "bdydns.com",
+        "bdydns.net",
+        "jomocdn.cn",
+        "jomocdn.net",
+        "jomodns.cn",
+        "jomodns.com",
+        "jomodns.net",
+        "shifen.com"
+      ],
+      "evidence": "指定的共享/资源/平台根域；已检查存在于原始 geosite 或前次产品清单中。直连属于本次用户指定策略，不等于域名仅在中国大陆部署。"
+    },
+    {
+      "id": "meituan",
+      "domain_suffix": [
+        "51ping.com",
+        "baobaoaichi.cn",
+        "dianping.com",
+        "dpfile.com",
+        "maoyan.com",
+        "meituan.com",
+        "meituan.net",
+        "mtyun.com",
+        "neixin.cn",
+        "sankuai.com"
+      ],
+      "evidence": "指定的共享/资源/平台根域；已检查存在于原始 geosite 或前次产品清单中。直连属于本次用户指定策略，不等于域名仅在中国大陆部署。"
+    }
+  ],
+  "shared": {
+    "domain": [],
+    "domain_suffix": [
+      "bytecdn.cn",
+      "bytecdn.com",
+      "bytecdn.net",
+      "bytedanceapi.com",
+      "bytedapm.com",
+      "bytedns.net",
+      "bytedns1.com",
+      "bytedns2.com",
+      "bytednsdoc.com",
+      "bytegoofy.com",
+      "byteimg.com",
+      "byteoversea.com",
+      "bytescm.com",
+      "bytetos.com",
+      "ibytedapm.com",
+      "ibytedtos.com",
+      "ibyteimg.com",
+      "pstatp.com",
+      "snssdk.com",
+      "volccdn.com",
+      "volcengine.com",
+      "volces.com",
+      "volcimagex.com",
+      "zijieapi.com",
+      "zijiecdn.com",
+      "gtimg.cn",
+      "gtimg.com",
+      "myqcloud.com",
+      "qcloud.com",
+      "qcloudcdn.com",
+      "qcloudimg.com",
+      "qlogo.cn",
+      "qpic.cn",
+      "qq.com",
+      "tencent-cloud.net",
+      "tencentcloudapi.com",
+      "tencentcos.com",
+      "tencentcs.com",
+      "tenpay.com",
+      "baidu.com",
+      "baidubce.com",
+      "bce-cdn.cn",
+      "bce-cdn.com",
+      "bce-cdn.net",
+      "bcebos.com",
+      "bdimg.com",
+      "bdstatic.com",
+      "bdycdn.cn",
+      "bdycdn.com",
+      "bdycdn.net",
+      "bdydns.cn",
+      "bdydns.com",
+      "bdydns.net",
+      "jomocdn.cn",
+      "jomocdn.net",
+      "jomodns.cn",
+      "jomodns.com",
+      "jomodns.net",
+      "shifen.com",
+      "51ping.com",
+      "baobaoaichi.cn",
+      "dianping.com",
+      "dpfile.com",
+      "maoyan.com",
+      "meituan.com",
+      "meituan.net",
+      "mtyun.com",
+      "neixin.cn",
+      "sankuai.com"
+    ]
+  },
+  "four_apps": {
+    "domain": [
+      "apd-pcdnwxlogin.teg.tencent-cloud.net",
+      "btrace.qq.com",
+      "dldir1.qq.com",
+      "slife.xy-asia.com",
+      "soup.v.qq.com",
+      "vweixinf.tc.qq.com",
+      "weixin110.qq.com",
+      "wup.imtt.qq.com",
+      "openapi.baidu.com",
+      "passport.baidu.com",
+      "wappass.baidu.com"
+    ],
+    "domain_suffix": [
+      "doubao.cn",
+      "doubao.com",
+      "doubaoapps.com",
+      "doubaocdn.com",
+      "iot-tencent.com",
+      "lbs.gtimg.com",
+      "map.qq.com",
+      "qlogo.cn",
+      "qpic.cn",
+      "servicewechat.com",
+      "tenpay.com",
+      "up-hl.3g.qq.com",
+      "vweixinthumb.tc.qq.com",
+      "wechat.com",
+      "wechatlegal.net",
+      "wechatos.net",
+      "wechatpay.com",
+      "weixin.com",
+      "weixin.qq.com",
+      "weixinbridge.com",
+      "weixinsxy.com",
+      "wx.gtimg.com",
+      "wx.qq.com",
+      "wxapp.tc.qq.com",
+      "wxs.qq.com",
+      "yun-hl.3g.qq.com",
+      "51ping.com",
+      "baobaoaichi.cn",
+      "dianping.com",
+      "dpfile.com",
+      "maoyan.com",
+      "meituan.com",
+      "meituan.net",
+      "mtyun.com",
+      "neixin.cn",
+      "sankuai.com",
+      "baidupcs.com",
+      "baidupcs.com.cn",
+      "baidupcs.net",
+      "baiduyuncdn.cn",
+      "baiduyuncdn.com",
+      "baiduyuncdn.net",
+      "nd-static.bdstatic.com",
+      "ndstatic.cdn.bcebos.com",
+      "pan.baidu.com",
+      "pcs.baidu.com",
+      "staticiot.cdn.bcebos.com",
+      "staticsns.cdn.bcebos.com",
+      "yun.baidu.com"
+    ]
+  },
+  "overseas_dedicated": {
+    "domain": [
+      "wetv.qq.com"
+    ],
+    "domain_suffix": [
+      "aliexpress.com",
+      "aliexpress.ru",
+      "bilibili.tv",
+      "byteplus.com",
+      "capcut.com",
+      "cici.com",
+      "ciciai.com",
+      "coze.com",
+      "didi-food.com",
+      "didiglobal.com",
+      "didimobility.co.jp",
+      "dola.com",
+      "dreamina.capcut.com",
+      "fizzo.org",
+      "iq.com",
+      "joybuy.com",
+      "keeta-global.com",
+      "kwai.com",
+      "larksuite.com",
+      "lazada.co.id",
+      "lazada.co.th",
+      "lazada.com",
+      "lazada.com.my",
+      "lazada.com.ph",
+      "lazada.sg",
+      "lazada.vn",
+      "mykeeta.com",
+      "snackvideo.com",
+      "temu.com",
+      "tiktok.com",
+      "tiktokshop.com",
+      "trip.com",
+      "voovmeeting.com",
+      "webnovel.com",
+      "wetv.vip",
+      "youku.tv",
+      "youkuplay.com",
+      "cici.com",
+      "ciciai.com",
+      "ciciaicdn.com",
+      "dola.com",
+      "mykeeta.com",
+      "keeta-global.com",
+      "1024terabox.com",
+      "bestclouddrive.com",
+      "freeterabox.com",
+      "nephobox.com",
+      "terabox.com",
+      "terabox1024.com",
+      "teraboxcdn.com"
+    ]
+  },
+  "shared_evidence": [
+    {
+      "domain_suffix": "bytecdn.cn",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance"
+      ]
+    },
+    {
+      "domain_suffix": "bytecdn.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytecdn.net",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytedanceapi.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytedapm.com",
+      "group": "bytedance",
+      "source_categories": [
+        "category-entertainment",
+        "geolocation-!cn",
+        "bytedance",
+        "tiktok"
+      ]
+    },
+    {
+      "domain_suffix": "bytedns.net",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytedns1.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytedns2.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytednsdoc.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytegoofy.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "byteimg.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "byteoversea.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance"
+      ]
+    },
+    {
+      "domain_suffix": "bytescm.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bytetos.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "ibytedapm.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "ibytedtos.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance"
+      ]
+    },
+    {
+      "domain_suffix": "ibyteimg.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance"
+      ]
+    },
+    {
+      "domain_suffix": "pstatp.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "snssdk.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "volccdn.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list",
+        "volcengine"
+      ]
+    },
+    {
+      "domain_suffix": "volcengine.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list",
+        "volcengine"
+      ]
+    },
+    {
+      "domain_suffix": "volces.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list",
+        "volcengine"
+      ]
+    },
+    {
+      "domain_suffix": "volcimagex.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list",
+        "volcengine"
+      ]
+    },
+    {
+      "domain_suffix": "zijieapi.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "zijiecdn.com",
+      "group": "bytedance",
+      "source_categories": [
+        "bytedance",
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "gtimg.cn",
+      "group": "tencent",
+      "source_categories": [
+        "tencent"
+      ]
+    },
+    {
+      "domain_suffix": "gtimg.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "myqcloud.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "qcloud.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "qcloudcdn.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "qcloudimg.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "qlogo.cn",
+      "group": "tencent",
+      "source_categories": [
+        "tencent"
+      ]
+    },
+    {
+      "domain_suffix": "qpic.cn",
+      "group": "tencent",
+      "source_categories": [
+        "tencent"
+      ]
+    },
+    {
+      "domain_suffix": "qq.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "tencent-cloud.net",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "tencentcloudapi.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "tencentcos.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "tencentcs.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "qcloud",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "tenpay.com",
+      "group": "tencent",
+      "source_categories": [
+        "cn",
+        "tencent",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "baidu.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "baidubce.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bce-cdn.cn",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "bce-cdn.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bce-cdn.net",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bcebos.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdimg.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdstatic.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdycdn.cn",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "bdycdn.com",
+      "group": "baidu",
+      "source_categories": [
+        "cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdycdn.net",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdydns.cn",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "bdydns.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "bdydns.net",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "jomocdn.cn",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "jomocdn.net",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "jomodns.cn",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "jomodns.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "jomodns.net",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "shifen.com",
+      "group": "baidu",
+      "source_categories": [
+        "baidu",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "51ping.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "baobaoaichi.cn",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "dianping.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "dpfile.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "maoyan.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "meituan.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "meituan.net",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "mtyun.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    },
+    {
+      "domain_suffix": "neixin.cn",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "geolocation-cn"
+      ]
+    },
+    {
+      "domain_suffix": "sankuai.com",
+      "group": "meituan",
+      "source_categories": [
+        "meituan",
+        "cn",
+        "geolocation-cn",
+        "china-list"
+      ]
+    }
+  ]
+}

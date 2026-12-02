@@ -1,0 +1,32 @@
+{
+  "route": {
+    "rule_set": [
+      {
+        "type": "local",
+        "tag": "china-direct",
+        "format": "binary",
+        "path": "china-direct.srs"
+      }
+    ],
+    "rules": [
+      {
+        "rule_set": [
+          "china-direct"
+        ],
+        "action": "route",
+        "outbound": "direct"
+      }
+    ]
+  },
+  "dns": {
+    "rules": [
+      {
+        "rule_set": [
+          "china-direct"
+        ],
+        "action": "route",
+        "server": "direct-dns-1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-12-01",
+  "base": {
+    "repository": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+    "release": "202611302204",
+    "category": "geosite:cn",
+    "sha256": "a7e6e8ff119ac19cc364cb1709083a9f821f5582992f83eee57a011278d61364",
+    "domain_entries": 110258,
+    "fields": {
+      "domain": 562,
+      "domain_suffix": 109688,
+      "domain_regex": 8
+    },
+    "reproduction_input": "reference/base-cn.source.json"
+  },
+  "shared_domains": {
+    "source": "同一 geosite.dat 的原始分类 + 已核对的四应用清单",
+    "count": 69,
+    "evidence": "reference/policy-inputs.json"
+  },
+  "senshinya": {
+    "repository": "https://github.com/senshinya/singbox_ruleset",
+    "commit": "9f481d1037350e35003f4abd944246a8f21f098e",
+    "used": "前次四应用明确域名；新增检查 China / ChinaMax / Tencent。未直接并入 ChinaMax 的 IP、进程、domain_keyword 或全部企业域名。",
+    "reason": "ChinaMax 含宽泛 domain_keyword、IP 和进程条目；本次仍使用 geosite:cn 纯域名基底，加上本包明确的共享及海外服务域名清单。"
+  },
+  "documentation": {
+    "source_format": "https://sing-box.sagernet.org/configuration/rule-set/source-format/",
+    "versions": {
+      "5": "自 sing-box 1.14.0 起支持；本包使用的新版 JSON 源格式"
+    },
+    "route_actions": "https://sing-box.sagernet.org/configuration/route/rule_action/",
+    "dns_actions": "https://sing-box.sagernet.org/configuration/dns/rule_action/",
+    "compiled_format": "使用 sing-box 1.14.6 编译；纯域名规则由编译器自动采用 SRS header version 2。源文件版本与二进制头版本不必相同。"
+  },
+  "scope": "域名类别与路由策略集合，非仅境内 IP/服务器判定；不包含 IP、进程或全局共享公共 CDN 根域。未修改运行中的客户端。",
+  "updated_at": "2026-12-02",
+  "overseas_direct": {
+    "source": "前次 22 组产品入口 + Cici 专用 CDN 和 TeraBox 清单",
+    "evidence": "reference/policy-inputs.json",
+    "policy": "全部并入 china-direct 直连，不再作为代理例外。"
+  },
+  "policy": "国内域名、全部已识别共享根域、清单内中国企业的海外服务域名均直连；无海外专用域名排除。overseas_dedicated 字段保留域名来源分类，其内容全部并入 china-direct。"
+}

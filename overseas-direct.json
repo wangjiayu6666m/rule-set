@@ -1,0 +1,56 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "wetv.qq.com"
+      ],
+      "domain_suffix": [
+        "1024terabox.com",
+        "aliexpress.com",
+        "aliexpress.ru",
+        "bestclouddrive.com",
+        "bilibili.tv",
+        "byteplus.com",
+        "capcut.com",
+        "cici.com",
+        "ciciai.com",
+        "ciciaicdn.com",
+        "coze.com",
+        "didi-food.com",
+        "didiglobal.com",
+        "didimobility.co.jp",
+        "dola.com",
+        "fizzo.org",
+        "freeterabox.com",
+        "iq.com",
+        "joybuy.com",
+        "keeta-global.com",
+        "kwai.com",
+        "larksuite.com",
+        "lazada.co.id",
+        "lazada.co.th",
+        "lazada.com",
+        "lazada.com.my",
+        "lazada.com.ph",
+        "lazada.sg",
+        "lazada.vn",
+        "mykeeta.com",
+        "nephobox.com",
+        "snackvideo.com",
+        "temu.com",
+        "terabox.com",
+        "terabox1024.com",
+        "teraboxcdn.com",
+        "tiktok.com",
+        "tiktokshop.com",
+        "trip.com",
+        "voovmeeting.com",
+        "webnovel.com",
+        "wetv.vip",
+        "youku.tv",
+        "youkuplay.com"
+      ]
+    }
+  ]
+}
