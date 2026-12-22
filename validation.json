@@ -1,0 +1,132 @@
+{
+  "checked_srs": 1828,
+  "config_check": true,
+  "checks": [
+    {
+      "group": "geosite-cn",
+      "target": "www.doubao.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-cn",
+      "target": "pan.baidu.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-cn",
+      "target": "weixin.qq.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-cn",
+      "target": "www.meituan.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-cn",
+      "target": "www.google.com",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geosite-cn",
+      "target": "qq.com.example.org",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geosite-cn",
+      "target": "notbaidu.com.example.org",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geoip-cn",
+      "target": "223.5.5.5",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geoip-cn",
+      "target": "2001:250::1",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geoip-cn",
+      "target": "8.8.8.8",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geoip-cn",
+      "target": "::1",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geoip-private",
+      "target": "192.168.1.1",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geoip-private",
+      "target": "::1",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geoip-private",
+      "target": "8.8.8.8",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geosite-google",
+      "target": "www.google.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-google",
+      "target": "google.com.example.org",
+      "expected": false,
+      "matched": false
+    },
+    {
+      "group": "geosite-baidu",
+      "target": "pan.baidu.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-meituan",
+      "target": "www.meituan.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-doubao",
+      "target": "www.doubao.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-tencent",
+      "target": "weixin.qq.com",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "group": "geosite-category-ads-all",
+      "target": "gtmajs.click",
+      "expected": true,
+      "matched": true
+    }
+  ]
+}
